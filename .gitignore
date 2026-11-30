@@ -1,0 +1,5 @@
+node_modules/
+dist/
+
+# OXE (oxe-cc) — pasta de estado local; não versionar
+.oxe/
